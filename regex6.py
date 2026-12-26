@@ -29,4 +29,11 @@ pattern = r"\b\d{7,15}\b" #this will entirely remove the pattern exceeding the r
 match_obj = re.findall(pattern, message)
 print(match_obj)
 
+pattern = r"\b\d{7,15}\b" #this will entirely remove the pattern exceeding the range of 15 or is below 7 
+match_objects_iter = re.finditer(pattern, message)
+print(match_obj)
+
+for obj in match_objects_iter : 
+    print(obj)
+
 
