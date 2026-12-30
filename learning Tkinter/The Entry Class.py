@@ -1,5 +1,6 @@
 import tkinter as tk
 import tkinter.font as tfont
+from tkinter import tk
 
 window = tk.Tk()
 window.minsize(width = 500, height = 600)
@@ -11,7 +12,6 @@ def button_function() :
     label.config(text = input_text, font = custom_font)
     label.pack(side = "top")
     
-
 user_input = tk.Entry(width = 50) #The Entry class is used to create an entry field in our window
 user_input.pack()
 
