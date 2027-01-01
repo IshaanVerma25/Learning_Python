@@ -75,7 +75,6 @@ def display_country(event) :
 
 countries.bind("<<ComboboxSelected>>", display_country) #This event is triggered when the user selects an option from the combobox.
 
-
 #Listbox is a widget that allows the user to select one or more options from a list of options. It can be used to display a list of items and allow the user to select one or more itmes
 food_items = ("Pizza", "Burger", "Pasta", "Garlic Bread", "Machos", "Salad")
 fav_food = tk.StringVar(value = food_items) #This variable is used to store the value of the listbox. It can be used to check which option is selected in the listbox.
